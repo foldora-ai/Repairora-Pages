@@ -1,0 +1,169 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  :root {
+    --background: 158 24% 6%;
+    --foreground: 145 18% 95%;
+
+    --card: 158 18% 10%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 158 18% 10%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 153 58% 57%;
+    --primary-foreground: 158 40% 10%;
+    --primary-readable: 151 70% 73%;
+
+    --secondary: 158 14% 16%;
+    --secondary-foreground: 0 0% 80%;
+
+    --muted: 158 14% 16%;
+    --muted-foreground: 150 9% 69%;
+
+    --accent: 174 55% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 158 14% 22%;
+    --input: 158 14% 22%;
+    --ring: 153 58% 57%;
+
+    --radius: 0.75rem;
+
+    --gradient-primary: linear-gradient(135deg, hsl(150, 57%, 66%), hsl(174, 54%, 51%));
+    --gradient-card: linear-gradient(180deg, hsl(158, 18%, 12%), hsl(158, 24%, 7%));
+    --gradient-glow: radial-gradient(600px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), hsl(153, 58%, 57%, 0.06), transparent 40%);
+    --shadow-glow: 0 0 60px -12px hsl(153, 58%, 57%, 0.3);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 3px;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-primary);
+  }
+
+  .text-primary-readable {
+    color: hsl(var(--primary-readable));
+  }
+
+  .bg-gradient-primary {
+    background-image: var(--gradient-primary);
+  }
+
+  .bg-gradient-card {
+    background-image: var(--gradient-card);
+  }
+
+  .glow-shadow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .section-padding {
+    @apply py-24 md:py-32;
+  }
+}
+
+@layer components {
+  .content-page-main {
+    @apply min-h-screen bg-background pt-16;
+  }
+
+  .content-hero {
+    @apply border-b border-border;
+  }
+
+  .content-hero-inner {
+    @apply container max-w-4xl py-16 md:py-24;
+  }
+
+  .content-eyebrow {
+    @apply text-xs font-semibold uppercase tracking-wider text-primary-readable;
+  }
+
+  .content-title {
+    @apply mt-4 text-4xl font-extrabold leading-tight text-foreground md:text-6xl;
+  }
+
+  .content-intro {
+    @apply mt-5 max-w-3xl text-lg leading-8 text-muted-foreground md:text-xl;
+  }
+
+  .content-body {
+    @apply container max-w-4xl space-y-16 py-14 md:space-y-20 md:py-20;
+  }
+
+  .content-section-title {
+    @apply text-2xl font-bold leading-tight text-foreground md:text-3xl;
+  }
+
+  .content-copy {
+    @apply mt-4 text-base leading-8 text-muted-foreground md:text-lg;
+  }
+
+  .content-card {
+    @apply rounded-xl border border-border bg-card p-6;
+  }
+
+  .content-callout {
+    @apply rounded-xl border border-primary/30 bg-card p-6 md:p-8;
+  }
+
+  .content-primary-button {
+    @apply inline-flex min-h-12 items-center justify-center rounded-lg bg-gradient-primary px-6 py-3 font-semibold text-primary-foreground transition-opacity hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-background;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.repairora-privacy { position: fixed; z-index: 1000; right: 1rem; bottom: 1rem; width: min(25rem, calc(100vw - 2rem)); padding: 18px; border: 1px solid #486d57; background: #173e30; color: #f1faf3; border-radius: 13px; box-shadow: 0 16px 45px #172f2340; font-size: 14px; line-height: 1.55; }
+.repairora-privacy[hidden] { display: none; }
+.repairora-privacy p { margin: 0 0 14px; }
+.repairora-privacy-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.repairora-privacy button { min-height: 44px; cursor: pointer; border: 1px solid #9cc6a7; border-radius: 7px; color: #fff; background: transparent; padding: 8px 15px; font: 650 14px "Segoe UI", system-ui, sans-serif; }
+.repairora-privacy button[data-accept] { background: #bde3c6; color: #173e30; }
+.repairora-privacy a { color: #d2ebd6; font-size: 13px; margin-left: 4px; }
+
+.content-body section[id], #features, #pricing, #faq, #how-it-works { scroll-margin-top: 5rem; }
