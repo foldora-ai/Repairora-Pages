@@ -8,7 +8,7 @@ window.RepairoraConfig = {
     provider: "Gumroad",
     // Copy the approved Repairora product URL from the existing Computora Gumroad account.
     url: "",
-    priceLabel: "$49.99 USD"
+    priceLabel: "$39.99 USD"
   },
   download: {
     enabled: false,

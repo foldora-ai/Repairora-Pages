@@ -5,5 +5,5 @@
   { q: "Can I restore quarantined files?", a: "Supported recovery requires the original parent folder, an available destination and the retained recovery payload and receipt. Permanently purged files cannot be recovered through Repairora." },
   { q: "Which Windows PCs is Repairora intended for?", a: "The launch package targets 64-bit Windows PCs. Windows 11 x64 is the recommended launch platform. See the system requirements for compatibility limits." },
   { q: "Does Repairora need an internet connection?", a: "Yes. Purchase, download, activation and license verification require internet access. Diagnostics and maintenance require online verification at launch and every 15 minutes. Local disk analysis and supported restoration take place on your computer." },
-  { q: "How much will Repairora cost?", a: "The proposed launch price is $49.99 USD as a one-time purchase. Checkout is closed." },
+  { q: "How much will Repairora cost?", a: "The proposed launch price is $39.99 USD as a one-time purchase. Checkout is closed." },
 ];

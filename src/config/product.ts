@@ -6,7 +6,7 @@
 
 export const product = {
   productName: "Repairora",
-  price: { label: "Planned launch offer", amount: 49.99, currency: "USD", display: "$49.99 USD" },
+  price: { label: "Planned launch offer", amount: 39.99, currency: "USD", display: "$39.99 USD" },
   platforms: {
     supported: ["Windows 11 (x64)"],
     requirements: ["Windows 11 x64 recommended", "64-bit Intel or AMD PC", ".NET 10 desktop runtime included", "Internet for activation and verification every 15 minutes", "Local NTFS folders for quarantine"],

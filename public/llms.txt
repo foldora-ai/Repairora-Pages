@@ -6,7 +6,7 @@
 
 - Launch website: https://repairora.computoraai.com/
 - Target platform: Windows x64; Windows 11 x64 is recommended for launch.
-- Proposed price: USD 49.99, one-time purchase. Checkout and public download are closed.
+- Proposed price: USD 39.99, one-time purchase. Checkout and public download are closed.
 - Diagnostics: CPU, physical memory, mounted volumes, network adapters and process resource usage.
 - Storage: read-only disk usage, largest files and folders, and duplicate-file analysis.
 - Startup: inventory of common startup entries and management of supported current-user Startup folder shortcuts.
