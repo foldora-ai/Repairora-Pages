@@ -1,4 +1,4 @@
-﻿import { motion } from "framer-motion";
+import { motion } from "framer-motion";
 import { Menu } from "lucide-react";
 
 const Navbar = () => {
@@ -11,7 +11,7 @@ const Navbar = () => {
     >
       <div className="container flex h-16 items-center justify-between gap-3">
         <a href="/" className="flex items-center gap-2 text-lg font-bold text-foreground">
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-primary text-primary-foreground">R</span>
+          <img src="/icon-192.png" width={32} height={32} alt="" aria-hidden="true" className="h-8 w-8 rounded-lg object-contain" />
           Repairora
         </a>
         <div className="hidden items-center gap-8 lg:flex">

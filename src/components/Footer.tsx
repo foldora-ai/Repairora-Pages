@@ -1,10 +1,10 @@
-﻿import { site } from "@/config/product";
+import { site } from "@/config/product";
 
 const Footer = () => (
   <footer className="border-t border-border py-12">
     <div className="container">
       <div className="flex flex-col items-center justify-between gap-8 md:flex-row">
-        <a href="/" className="flex shrink-0 items-center gap-2 text-lg font-bold text-foreground"><span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-primary text-primary-foreground">R</span>Repairora</a>
+        <a href="/" className="flex shrink-0 items-center gap-2 text-lg font-bold text-foreground"><img src="/icon-192.png" width={32} height={32} alt="" aria-hidden="true" className="h-8 w-8 rounded-lg object-contain" />Repairora</a>
         <a href="https://computoraai.com/" className="group inline-flex shrink-0 items-center gap-2 rounded-full border border-border bg-secondary/40 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground transition-colors hover:border-primary/40 hover:text-foreground"><span className="h-1.5 w-1.5 rounded-full bg-primary" />By Computora AI</a>
         <nav className="flex flex-wrap items-center justify-center gap-6 text-sm text-muted-foreground" aria-label="Footer navigation">
           <a href="/#features" className="transition-colors hover:text-foreground">Features</a>
