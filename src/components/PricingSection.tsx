@@ -16,13 +16,13 @@ const PricingSection = () => {
       <div className="container">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-3xl font-bold text-foreground md:text-5xl">Simple <span className="text-gradient">pricing</span></h2>
-          <p className="mt-4 text-muted-foreground md:text-lg">Planned one-time purchase.</p>
+          <p className="mt-4 text-muted-foreground md:text-lg">One-time purchase. No subscription.</p>
         </div>
         <div className="mx-auto mt-12 grid max-w-5xl gap-6 lg:grid-cols-[0.9fr_1.1fr]">
           <div className="rounded-xl border border-primary/30 bg-card p-8">
             <div className="text-sm font-semibold uppercase tracking-wide text-primary-readable">{product.price.label}</div>
             <div className="mt-4 flex items-end gap-2"><span className="text-5xl font-extrabold text-foreground">{product.price.display}</span></div>
-            <p className="mt-3 text-sm text-muted-foreground">Proposed one-time price. No subscription planned.</p>
+            <p className="mt-3 text-sm text-muted-foreground">Pay once for your Repairora license.</p>
             <div className="mt-8 flex flex-col gap-3">
               {gumroadCheckout ? (
                 <a href={gumroadCheckout} target="_blank" rel="noopener noreferrer" data-analytics-event="checkout_link_clicked" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-gradient-primary px-6 py-3 text-base font-semibold text-primary-foreground transition-opacity hover:opacity-90"><CreditCard className="h-5 w-5" /> Buy via Gumroad — {product.price.display}</a>
@@ -33,7 +33,7 @@ const PricingSection = () => {
             </div>
             <div className="mt-6 flex items-start gap-2 text-sm text-muted-foreground">
               <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-              <p>{gumroadCheckout ? "Complete your purchase on Gumroad. Your Repairora license key will be delivered instantly by email after successful payment." : "Purchases are currently unavailable. Review the system requirements and license terms before purchase."}</p>
+              <p>{gumroadCheckout ? "Complete your purchase on Gumroad. Computora support delivers your license key manually by email after payment verification; delivery is not instant." : "Purchases are currently unavailable. Review the system requirements and license terms before purchase."}</p>
             </div>
             <p className="mt-4 text-center text-xs text-muted-foreground">After payment, use the download and license instructions supplied with your purchase.</p>
             <p className="mt-3 text-center text-xs text-muted-foreground"><a href="/legal/terms/#licensing" className="underline underline-offset-4">Licensing</a> · <a href="/legal/refunds/" className="underline underline-offset-4">Refund policy</a></p>
