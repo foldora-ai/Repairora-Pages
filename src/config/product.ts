@@ -26,7 +26,7 @@ interface LaunchConfig {
 
 export function checkoutUrl(source: string, content: string, medium = "referral"): string | undefined {
   const checkout = (window as Window & { RepairoraConfig?: LaunchConfig }).RepairoraConfig?.checkout;
-  if (!checkout?.enabled || checkout.provider !== "Gumroad" || !checkout.url) return undefined;
+  if (!checkout?.enabled || checkout.provider !== "Gumroad" || checkout.url !== "https://computora.gumroad.com/l/repairora") return undefined;
 
   try {
     const url = new URL(checkout.url);

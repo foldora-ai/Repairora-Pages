@@ -6,19 +6,19 @@
 
 - Launch website: https://repairora.computoraai.com/
 - Target platform: Windows x64; Windows 11 x64 is recommended for launch.
-- Proposed price: USD 39.99, one-time purchase. Checkout and public download are closed.
+- Price: USD 39.99 once via [Gumroad](https://computora.gumroad.com/l/repairora). Installer access is for buyers. Support manually emails a license key after payment verification.
 - Diagnostics: CPU, physical memory, mounted volumes, network adapters and process resource usage.
 - Storage: read-only disk usage, largest files and folders, and duplicate-file analysis.
 - Startup: inventory of common startup entries and management of supported current-user Startup folder shortcuts.
 - Cleanup: review eligible temporary files and confirm selected quarantine actions. Quarantine retains allocated storage; separately approved permanent purge removes eligible payloads.
 - Recovery: retained payloads and receipts, available original parent directory and unoccupied destination are required for supported restore.
 - Licensing: activate the emailed license key from the License page using Keygen. Internet verification is required at launch and every 15 minutes for diagnostics and maintenance. Supported restoration remains available after verification expires.
-- Website privacy: optional analytics are disabled. Preferences can be changed with Privacy settings in the website footer.
+- Website privacy: optional analytics require consent. Preferences can be changed with Privacy settings in the website footer.
 
 ## Pages
 
-- [Repairora](https://repairora.computoraai.com/): Product overview, features, planned pricing and FAQs.
-- [Windows download and system requirements](https://repairora.computoraai.com/download.html): System compatibility, package and planned purchase and installation workflow.
+- [Repairora](https://repairora.computoraai.com/): Product overview, features, pricing and FAQs.
+- [Windows download and system requirements](https://repairora.computoraai.com/download.html): System compatibility, package and purchase and installation workflow.
 - [Terms and software license](https://repairora.computoraai.com/legal/terms/): License scope, product use, validation and purchase terms.
 - [Privacy policy](https://repairora.computoraai.com/legal/privacy/): Local processing, licensing data, website privacy choices and support.
 - [Refund policy](https://repairora.computoraai.com/legal/refunds/): Provider-specific refund and applicable consumer rights.

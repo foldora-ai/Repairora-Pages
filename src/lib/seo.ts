@@ -50,6 +50,13 @@ export function softwareApplicationSchema() {
     description:
       "Repairora helps inspect Windows PC health, storage, startup apps and selected temporary-file maintenance.",
     featureList: product.claims,
+    offers: {
+      "@type": "Offer",
+      price: product.price.amount.toFixed(2),
+      priceCurrency: product.price.currency,
+      availability: "https://schema.org/InStock",
+      url: "https://computora.gumroad.com/l/repairora",
+    },
     publisher: { "@id": `${site.url}/#organization` },
   };
 }
@@ -61,7 +68,7 @@ export function homepagePageSchema() {
     url: `${site.url}/`,
     name: "Repairora | Windows PC Diagnostics & Maintenance",
     description:
-      "Inspect Windows PC health, storage, duplicate files and startup apps. Review eligible temporary files before cleanup.",
+      "Inspect Windows PC health, disk usage, duplicate files and startup apps. Buy Repairora on Gumroad for $39.99 USD once. License keys are emailed manually.",
     isPartOf: { "@id": `${site.url}/#website` },
     about: { "@id": `${site.url}/#software` },
 

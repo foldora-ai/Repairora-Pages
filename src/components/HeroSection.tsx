@@ -42,7 +42,7 @@ const HeroSection = () => {
               </a>
             </div>
             <div className="mt-4 text-sm text-white/70">Windows x64 · Windows 11 recommended</div>
-            <div className="mt-3 text-sm text-white/60">Planned {product.price.display} one-time purchase · Checkout closed</div>
+            <div className="mt-3 text-sm text-white/60">{product.price.display} once via Gumroad. License emailed manually after payment verification.</div>
           </div>
           <p className="mt-4 text-sm text-muted-foreground"><a href="/download.html#requirements" className="underline underline-offset-4 transition-colors hover:text-foreground">View system requirements and installation guide</a></p>
           <div className="mx-auto mt-7 grid max-w-3xl grid-cols-2 gap-2 text-left sm:grid-cols-4">

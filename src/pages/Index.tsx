@@ -17,7 +17,7 @@ const Index = () => (
   <div className="min-h-screen bg-background">
     <SeoHead
       title="Repairora | Windows PC Diagnostics & Maintenance"
-      description="Inspect Windows PC health, storage, duplicate files and startup apps. Review eligible temporary files before cleanup."
+      description="Inspect Windows PC health, disk usage, duplicate files and startup apps. Buy Repairora on Gumroad for $39.99 USD once. License keys are emailed manually."
       canonical={absoluteUrl()}
       schema={homepageSchema(homepageFaqs)}
     />

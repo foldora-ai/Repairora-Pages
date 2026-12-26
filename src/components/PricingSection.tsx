@@ -52,8 +52,8 @@ const PricingSection = () => {
               <div className="rounded-xl border border-border bg-card p-6">
                 <h3 className="text-lg font-semibold text-foreground">After purchase</h3>
                 <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm text-muted-foreground">
-                  <li>{gumroadCheckout ? "Complete your one-time purchase on Gumroad and check your receipt and separate license email." : "Complete checkout when purchase becomes available."}</li>
-                  <li>Download and install Repairora on a supported Windows PC.</li>
+                  <li>Keep your Gumroad receipt and check your email for the separate license key.</li>
+                  <li>Download the installer from your Gumroad purchase and install it on a supported Windows PC.</li>
                   <li>Enter your emailed license key in License, select Activate license and verify online.</li>
                 </ol>
               </div>
