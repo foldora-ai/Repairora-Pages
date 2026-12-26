@@ -10,6 +10,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         home: resolve(__dirname, "index.html"),
+        startup: resolve(__dirname, "startup-app-missing-task-manager/index.html"),
         download: resolve(__dirname, "download.html"),
         legal: resolve(__dirname, "legal.html"),
         terms: resolve(__dirname, "legal/terms/index.html"),

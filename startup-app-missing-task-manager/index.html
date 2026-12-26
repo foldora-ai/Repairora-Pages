@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#183a2d">
+    <title>App starts at sign-in but is missing from Task Manager | Repairora</title>
+    <meta name="description" content="Trace a Windows sign-in app to a personal shortcut, shared Startup folder or Run entry. Learn what you can safely disable and how to reverse a change.">
+    <link rel="canonical" href="https://repairora.computoraai.com/startup-app-missing-task-manager/">
+    <link rel="stylesheet" href="/src/index.css">
+    <script defer src="/site-config.js"></script>
+    <script defer src="/privacy-consent.js"></script>
+    <script defer src="/site.js"></script>
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+    <link rel="apple-touch-icon" href="/icon-192.png">
+    <link rel="manifest" href="/site.webmanifest">
+</head>
+  <body>
+    <div id="header-root"><nav class="container flex h-16 items-center justify-between"><a class="flex items-center gap-2 font-bold" href="/"><img src="/icon-192.png" width="32" height="32" alt="" aria-hidden="true">Repairora</a><a href="/#pricing" class="text-sm">Pricing</a></nav></div>
+    <main class="content-page-main"><div class="content-hero"><div class="content-hero-inner">
+      <p class="content-eyebrow">Windows startup troubleshooting</p>
+      <h1 class="content-title">App starts at sign-in but is missing from Task Manager</h1>
+      <p class="content-intro">An empty Startup apps list does not tell you what launched a particular window. Check which account starts the app and where the launch instruction lives.</p>
+    </div></div>
+    <article class="content-body">
+      <section>
+        <h2 class="content-section-title">Start with one sign-in</h2>
+        <p class="content-copy">Write down the app name, the Windows account and when the window appears. Close the app before signing out, then sign back in. If the window only returns when you left it open, check the app's session restore preferences before removing a shortcut.</p>
+      </section>
+      <section>
+        <h2 class="content-section-title">Check the app before changing Windows</h2>
+        <p class="content-copy">Look for a launch-at-login switch inside the app. Then open Settings > Apps > Startup. Check for the publisher or launcher name as well as the window title. If a familiar app has its own startup switch, turn it off there first and repeat the sign-in. Change one thing at a time.</p>
+      </section>
+      <section>
+        <h2 class="content-section-title">Compare the two Startup folders</h2>
+        <p class="content-copy">Press Windows key + R, type <code>shell:startup</code> and press Enter. This opens your account's Startup folder. Repeat with <code>shell:common startup</code> for the shared folder. For a shortcut you recognize, open Properties and compare its Target with the program that starts. Leave shared shortcuts in place while you check who else needs them.</p>
+      </section>
+      <section>
+        <h2 class="content-section-title">What if the same app appears twice?</h2>
+        <p class="content-copy">Suppose you find a personal shortcut and a shared shortcut pointing to the same program. Disabling the personal shortcut still leaves the shared launch path. Record both locations before you change anything. A repeated name alone does not prove the targets match.</p>
+      </section>
+      <section>
+        <h2 class="content-section-title">When Repairora can help</h2>
+        <p class="content-copy">Open Startup management to compare names and sources from both Startup folders and the user and machine Run and RunOnce registry locations. Preview eligible shortcuts from your own Startup folder. If you recognize one you want to stop, disable just that shortcut, then sign in again. Keep its recovery information so you can restore it from Startup management if needed.</p>
+      </section>
+      <section>
+        <h2 class="content-section-title">When to leave the entry alone</h2>
+        <p class="content-copy">Repairora shows shared shortcuts and registry entries for inspection only. If the only match is a registry entry, use the application's own preferences or ask the administrator who installed it. If the inventory has no match, a scheduled task or service may be involved. Avoid disabling unfamiliar security, backup or workplace software to test a guess.</p>
+      </section>
+      <p class="content-copy"> <a href="https://support.microsoft.com/en-us/windows/experience/startup-boot/configure-startup-applications-in-windows">Microsoft's Windows startup instructions</a> cover the manual checks. If one shortcut explains the issue, you can handle it in Windows.</p>
+      <div class="content-callout">For an inventory and reversible shortcut changes, check <a href="/download.html">Repairora's requirements and license</a>. Diagnostics and changes require online verification.</div>
+    </article></main>
+    <div id="footer-root"><footer class="border-t border-border py-12"><nav class="container flex flex-wrap gap-6 text-sm text-muted-foreground"><a href="/">Home</a><a href="/legal/terms/">Terms &amp; License</a><a href="/legal/privacy/">Privacy Policy</a><a href="/legal/refunds/">Refund Policy</a><button type="button" data-repairora-privacy-open>Privacy Settings</button></nav></footer></div>
+  <script type="module" src="/src/main.tsx"></script></body>
+</html>
+
+
+

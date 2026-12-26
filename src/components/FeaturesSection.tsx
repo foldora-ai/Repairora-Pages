@@ -48,6 +48,7 @@ const FeaturesSection = () => {
             </motion.div>
           ))}
         </div>
+        <p className="mt-8 text-center"><a className="text-primary-readable underline" href="/startup-app-missing-task-manager/">Why does an app start at sign-in if Task Manager does not list it?</a></p>
       </div>
     </section>
   );
