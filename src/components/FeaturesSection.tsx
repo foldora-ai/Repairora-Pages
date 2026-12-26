@@ -4,7 +4,12 @@ import { Activity, HardDrive, Eye, Files, FolderTree, ShieldCheck, ListStart, Cp
 const features = [
   { icon: Activity, title: "System diagnostics", desc: "Inspect CPU, physical memory, mounted volumes and network adapters." },
   { icon: Cpu, title: "Process diagnostics", desc: "Review memory use and CPU samples for running processes." },
-  { icon: HardDrive, title: "Disk analysis", desc: "Read-only analysis of logical storage use, largest files and folders." },
+  { icon: HardDrive, title: "Disk analysis", desc: (
+    <>
+      Read-only analysis of logical storage use, largest files and folders.{" "}
+      To sort the files you keep, <a className="text-primary-readable underline" href="https://cleanoraai.com/">preview folder moves with Cleanora AI</a>.
+    </>
+  ) },
   { icon: Files, title: "Duplicate-file analysis", desc: "Identify groups of duplicate files by content without modifying them." },
   { icon: ListStart, title: "Startup inventory", desc: "Inspect common Windows startup entries and manage supported current-user Startup shortcuts." },
   { icon: Eye, title: "Cleanup preview", desc: "Review eligible temporary files and select candidates for quarantine." },
